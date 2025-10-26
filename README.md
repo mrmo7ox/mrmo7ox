@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack Developer & Cybersecurity Researcher | Crafting Secure, Scalable Solutions</h3>
 <p>Passionate about crafting secure, scalable full-stack applications and exploring the latest in cybersecurity. Let’s innovate together!</p>
 
-- 🔭 I’m currently working on [**cub3d**](https://github.com/mrmo7ox/cub3d)  
+- 🔭 I’m currently working on [**inception**](https://github.com/mrmo7ox/inception)  
 - 📫 How to reach me **moel-oua@student.1337.ma**
 
 <h3 align="left">Connect with me:</h3>
@@ -14,9 +14,9 @@
 <a href="https://x.com/mrmo7ox">
    <img src="https://skillicons.dev/icons?i=twitter" />
 </a>
-<a href="https://mo7ox.com">
+<!-- <a href="https://mo7ox.com">
    <img style="width:48px;" src="https://mo7ox.com/wp-content/uploads/2025/03/cropped-icon.png" />
-</a>
+</a> -->
 </p>
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
