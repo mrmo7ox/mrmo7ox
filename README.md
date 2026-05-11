@@ -27,8 +27,8 @@
 </p>
 <h4>📰 My recent Articles</h4>
 
-<a align="center" href="https://mo7ox.com/bcamp_details/libft/">Libft</a>
+<a align="center" href="https://mrmo7ox.github.io/Support.html">Support</a>
 
-<a align="center" href="https://mo7ox.com/ctf_details/ssti1/">SSTI1</a>
+<a align="center" href="https://mrmo7ox.github.io/Cap.html">Cap</a>
 
-<a align="center" href="https://mo7ox.com/ctf_details/flag-hunters/">Flag-hunters</a>
+<a align="center" href="https://mrmo7ox.github.io/Silentium.html">Silentium</a>
