@@ -27,7 +27,7 @@
 </p>
 <h4>📰 My recent Articles</h4>
 
-<a align="center" href="https://mrmo7ox.github.io/Support.html">Support</a>
+<a align="center" href="https://mrmo7ox.github.io/assault-cube.html">Assault Cube Cheat (aimbot + esp) linux + windows</a>
 
 <a align="center" href="https://mrmo7ox.github.io/Cap.html">Cap</a>
 
