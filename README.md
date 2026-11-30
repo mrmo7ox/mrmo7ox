@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack Developer & Cybersecurity Researcher | Crafting Secure, Scalable Solutions</h3>
 <p>Passionate about crafting secure, scalable full-stack applications and exploring the latest in cybersecurity. Let’s innovate together!</p>
 
-- 🔭 I’m currently working on [**ft_transcendence**](https://github.com/mrmo7ox/ft_transcendence)  
+- 🔭 I’m currently working on [**EasyEditor**](https://github.com/mrmo7ox/easyeditor)  
 - 📫 How to reach me **moel-oua@student.1337.ma**
 
 <h3 align="left">Connect with me:</h3>
